@@ -52,5 +52,23 @@
    "old": "4/19",
    "plain": "10/17"
   }
+ },
+ "tools_sonnet": {
+  "right": 150,
+  "all_brands": 150,
+  "wrong_part": 1,
+  "needless": 0,
+  "skipped": 0,
+  "cases": 151,
+  "calls": 3.3,
+  "seconds": 12.9,
+  "by_kind": {
+   "absent": "20/20",
+   "check": "36/36",
+   "extra": "19/19",
+   "missing": "40/40",
+   "old": "19/19",
+   "plain": "16/17"
+  }
  }
 }

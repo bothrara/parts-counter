@@ -9,19 +9,21 @@ This assistant finds the part that fits, and asks a question **only when the ans
 
 ## Results
 
-269 conversations, same small model (`claude-haiku-4-5`) and same catalog for every design. A simulated mechanic answers questions from the true data of
+269 conversations and the same catalog for every design. All of them use the same small model (`claude-haiku-4-5`) except where noted. A simulated mechanic answers questions from the true data of
 the car. The hard set adds a second car mentioned in passing, a detail corrected in the same message, shop slang, and badly misspelled names.
 
 | Design | Normal set (151) | Hard set (118) | Wrong part offered | Needless question | Needed question skipped |
 |---|---|---|---|---|---|
 | Search the catalog (BM25, 30 lines), then one model call | 101 (67%) | 66 (56%) | 34 | 72 | 16 |
 | Agent that uses three catalog tools as it likes | 133 (88%) | 105 (89%) | 16 | 29 | 17 |
+| The same agent with a larger model (`claude-sonnet-5-6`) | 150 (99%) | 118 (100%) | 1 | 0 | 0 |
 | **Model reads the message, code picks the part (this project)** | 151 (100%) | 118 (100%) | 0 | 0 | 0 |
 
 "Wrong part" also counts a "yes, it fits" when it does not.
 
-The useful finding is where to put the line between the model and the code. The small model reads messy messages almost perfectly. It is much worse at
-applying four fitment conditions to a table, and it does not notice when it gets that wrong. So here it only reads, and plain code does the rest.
+The useful finding is where to put the line between the model and the code. The small model reads messy messages almost perfectly. It is much worse at applying four
+fitment conditions to a table, and it does not notice when it gets that wrong. A larger model can do both, but it takes 3.3 model calls per conversation instead of 1.3, each at a
+higher price. With the split, the small model is enough, and it is impossible for a reply to show a part that the rules did not choose.
 
 A full score does **not** mean the problem is solved. The messages are short and were written by a model from clean facts, and real catalogs are bigger and have
 errors in them.
