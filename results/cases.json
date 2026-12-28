@@ -1,0 +1,4211 @@
+[
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2016,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2016-04"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey need rear brake rotor for '16 castellan page touring fwd. part # ?",
+  "truth": [
+   "KB17406"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2015,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2015-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need battery for '15 castellan rook - what do u have in stock?",
+  "truth": [
+   "KK14207",
+   "OK14200"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2018-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim",
+   "built"
+  ],
+  "text": "need rear brake rotor for '18 norvane tarn touring - 2018-01 build. what u got?",
+  "truth": [
+   "DD13122"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2026,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2026-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need spark plugs for '26 norvane arden fwd - whatcha got in stock?",
+  "truth": [
+   "DC11267",
+   "KE11260",
+   "OD11253"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2017,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2017-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "KC10602"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, got a '17 norvane arden 3.0 v6 awd sport. need to confirm KC10602 fits this. thx",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2023,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2023-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "DA13759"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "hey, need to check if DA13759 fits a '23 Norvane Tarn 2.5 FWD. can u confirm?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2025,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2025-10"
+  },
+  "want": {
+   "task": "check",
+   "number": "KF2919"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "hey does KF2919 fit a '25 Castellan Bastion 2.0 turbo AWD? customer's askin",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2004,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need water pump for '04 tamsin brook 3.0 v6. wut u got?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2015,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2015-02"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim",
+   "built"
+  ],
+  "text": "need front brake pads for '15 castellan bastion 1.6 hybrid fwd base. built 02/2015. lmk what u got",
+  "truth": [
+   "DE15194",
+   "OG15201"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2022,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "320 mm",
+   "built": "2022-02"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need rear wheel bearing for '22 norvane skye. which side?",
+  "truth": [
+   "DA12583"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2012,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "320 mm",
+   "built": "2012-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "oil filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need oil filter for '12 castellan bastion. part # pls",
+  "truth": [
+   "DJ15411",
+   "OK15404"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2015,
+   "trim": "Sport",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2015-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need spark plugs for a '15 tamsin drift - what do u have in stock?",
+  "truth": [
+   "KD24931"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2018,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2018-11"
+  },
+  "want": {
+   "task": "check",
+   "number": "OB18533"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "need to know if OB18533 fits a '18 veyra lumen base. can you confirm?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2026,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2026-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "OG25904"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "yo does OG25904 fit a '26 tamsin drift base? thx",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2021,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2021-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "DD2674"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey does DD2674 fit a '21 castellan rook awd? need to confirm b4 ordering",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2024-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "clutch kit"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need clutch kit for '24 norvane skye 2.5 - wht do u have in stock",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2010,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2010-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need air filter for '10 veyra halo fwd. whatcha got?",
+  "truth": [
+   "DC20822",
+   "KA20815",
+   "OJ20829"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2025,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2025-12"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "hey need rear brake pads for a '25 tamsin drift 2.0 turbo. whatcha got?",
+  "truth": [
+   "DE25561",
+   "KH25568",
+   "OF25575"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2011,
+   "trim": "Sport",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2011-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need a water pump for '11 veyra corso. whats the part # and cost?",
+  "truth": [
+   "DK19492",
+   "KD19485",
+   "OD19499"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2022,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2022-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "OH19989"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to know if OH19989 fits a '22 corso 1.6 hybrid fwd - can u confirm that part works for veyra?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2010,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2010-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "DK23447"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does DK23447 fit a '10 tamsin brook sport awd? need to confirm b4 ordering",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2016,
+   "trim": "Sport",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2016-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "OE4226"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "yo need to verify OE4226 fits a '16 tamsin drift 1.6 hybrid sport - can u confirm that's good for this car?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2016,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2016-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "radiator hose"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need radiator hose for '16 tamsin brook 2.0 turbo, got a part # or should i look it up?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2019,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2019-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "oil filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "brakes",
+   "built"
+  ],
+  "text": "need oil filter for '19 castellan page 1.6 hybrid, front rotor 300mm, may '19 build. what do u have?",
+  "truth": [
+   "KD17427"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2015,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2015-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need rear brake pads for '15 veyra corso 1.6 hybrid. whats ur lead time?",
+  "truth": [
+   "KJ19345",
+   "OC19338"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2013,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2013-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need front lca for '13 castellan bastion. rotor size is 320mm front. whats the part # and cost?",
+  "truth": [
+   "DE15607",
+   "OF15600"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2015,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2015-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "hey need air filter for '15 veyra lumen, may 2015 build. wht do u have?",
+  "truth": [
+   "KJ18267",
+   "OC18260"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2018-10"
+  },
+  "want": {
+   "task": "check",
+   "number": "OE10987"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "hey does OE10987 fit a '18 norvane arden?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2014,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2014-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "KE22180"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "yo does KE22180 work on a '14 tamsin fell 1.6 hybrid? need to confirm b4 i order",
+  "truth": true,
+  "must_ask": true
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2014,
+   "trim": "Sport",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2014-10"
+  },
+  "want": {
+   "task": "check",
+   "number": "DB3498"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does DB3498 fit a '14 veyra corso sport awd? need to confirm b4 ordering",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2024,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2024-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "radiator hose"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need radiator hose for '24 norvane arden 2.0 turbo. part # plz?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2018-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "brakes"
+  ],
+  "text": "need rear brake pads for '18 castellan page fwd. 300mm front rotors. wht u got?",
+  "truth": [
+   "DF17336",
+   "KA17322",
+   "OJ17329"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2024,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2024-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "alternator"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need alternator for '24 tamsin fell fwd",
+  "truth": [
+   "OJ23076"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2015,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2015-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "hey need front LCA for '15 veyra lumen. part # ?",
+  "truth": [
+   "DJ18421",
+   "KH18428"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2024,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2024-12"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need front brake pads for '24 castellan rook w/ 330mm rotors",
+  "truth": [
+   "DG14662",
+   "KA14655"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2020,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2020-02"
+  },
+  "want": {
+   "task": "check",
+   "number": "KG25232"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to confirm - kG25232 fits a '20 tamsin drift 1.6 hybrid fwd touring? thx",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2026,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2026-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "DF3668"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, got a '26 veyra halo base, 1.6 hybrid fwd. does DF3668 fit this?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2004,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need spark plugs for '04 veyra corso 1.6 hybrid. wut u got?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2018-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need front wheel bearing for '18 norvane arden fwd. what u got?",
+  "truth": [
+   "OG10861"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2013,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2013-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "need battery for 2013 castellan rook touring. whatcha got",
+  "truth": [
+   "KG14193"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2026,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2026-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need spark plug for '26 tamsin fell. part # plz",
+  "truth": [
+   "DK23048",
+   "KJ23055",
+   "OK23041"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2016,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2016-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need water pump for '16 norvane tarn fwd. part # pls",
+  "truth": [
+   "DJ13297",
+   "KA13290"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2018,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2018-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "KH11855"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to know if KH11855 fits '18 norvane skye 2.0 turbo fwd. can you confirm?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2012,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2012-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "DK2298"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "hey, got a '12 norvane skye 2.0 turbo awd - does DK2298 fit this?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "345 mm",
+   "built": "2026-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "clutch kit"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "hey need clutch kit for '26 norvane arden 3.0 v6. wht do u have in stock?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2024,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2024-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim",
+   "brakes"
+  ],
+  "text": "need water pump for '24 norvane arden base w/ 300mm front rotors. part # ?",
+  "truth": [
+   "DK11337",
+   "KC11330",
+   "OD11344"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2025,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2025-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need front brake pads for '25 tamsin brook, 300mm rotors. whats the part # & availability?",
+  "truth": [
+   "DK24336",
+   "OK24343"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2013,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2013-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need rear rotor for '13 castellan bastion. front is 280mm. wht do u have in stock?",
+  "truth": [
+   "DF15320",
+   "KE15327"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2016,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2016-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "cabin filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need cabin filter for '16 veyra corso, 330mm front rotors. wht yr/engine u got in stock?",
+  "truth": [
+   "KA20192"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2010,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2010-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "KD23342"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "need to know if KD23342 fits a '10 tamsin brook 2.5 touring. can u confirm?",
+  "truth": true,
+  "must_ask": true
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2021,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "320 mm",
+   "built": "2021-09"
+  },
+  "want": {
+   "task": "check",
+   "number": "DH11631"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, got a '21 norvane skye touring 3.0 v6 fwd - does DH11631 fit this?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2018-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "DH3044"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey does dh3044 fit a '18 castellan page awd? need to confirm b4 i order",
+  "truth": true,
+  "must_ask": true
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2003,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need air filter for '03 veyra lumen 1.6 hybrid. whats the part # & price?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2018-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim",
+   "brakes"
+  ],
+  "text": "need rear rotor for '18 tamsin drift 1.6 hybrid awd touring. front is 280mm - what's the rear?",
+  "truth": [
+   "KC25239"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2023,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2023-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need rear brake rotor for '23 tamsin drift - part # ?",
+  "truth": [
+   "DB25652",
+   "KA25659"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2012,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2012-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need rear brake pads for '12 veyra corso. what u got in stock?",
+  "truth": [
+   "OH19352"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2026-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need front brake rotor for '26 tamsin brook 2.5 - wht part # do u have?",
+  "truth": [
+   "OA24392"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2019,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2019-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "KB24301"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to know if KB24301 fits a '19 tamsin brook touring fwd. thanks",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2015,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2015-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "OJ19310"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to check if OJ19310 fits a '15 corso 1.6 hybrid fwd. can u confirm that part # for veyra? don't have that one in our system",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2013,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2013-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "KK3155"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey does KK3155 fit a '13 veyra lumen touring w the 2.5? need to confirm b4 i order",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2003,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need rear brake rotor for '03 castellan bastion 2.0 turbo. wht do u have in stock?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2013,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2013-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "oil filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need oil filter for '13 castellan page 2.5 fwd",
+  "truth": [
+   "DD16951",
+   "KH16944"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2024-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "built"
+  ],
+  "text": "need rear wheel bearing for '24 tamsin drift 2.0 turbo, built 11/24. which side?",
+  "truth": [
+   "DF25799",
+   "KC25792",
+   "OD25806"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2011,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2011-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need front wheel bearing for '11 norvane tarn. part # ?",
+  "truth": [
+   "DB12898",
+   "KB12912",
+   "OF12905"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2017,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2017-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "oil filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "need oil filter for '17 norvane skye sport. part # ?",
+  "truth": [
+   "DG11841"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2017,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2017-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "KK23111"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey, got a '17 tamsin fell sport w/ 3.0 v6 - does KK23111 fit this?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "330 mm",
+   "built": "2017-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "DB21277"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey, need to confirm db21277 fits a '17 veyra halo 3.0 v6 touring - that the right one?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2011,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2011-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "DH3165"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does DH3165 fit a '11 veyra lumen touring awd? thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2005,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2005-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need water pump for '05 veyra corso 2.5. whats the part # and cost?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2019,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2019-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need rear wheel bearing for '19 tamsin drift fwd. wht part # u got?",
+  "truth": [
+   "KH25449",
+   "OE25442"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2010,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2010-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need front wheel bearing for '10 tamsin brook. got a part # or should i look it up?",
+  "truth": [
+   "DK23741",
+   "KG23748",
+   "OC23734"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2013,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2013-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need rear brake pads for '13 veyra lumen - whats the part # & price?",
+  "truth": [
+   "DF18141",
+   "KD18127",
+   "OB18134"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2017-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "KC18274"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does KC18274 fit a '17 veyra lumen 1.6 hybrid awd touring? customer asking",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2025,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2025-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "KG15054"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey, need to confirm - does KG15054 fit a '25 castellan rook fwd? thx",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2026-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "DK3228"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need to know if DK3228 fits a '26 veyra lumen - can you confirm?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2004,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need air filter for '04 castellan page 2.5",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2018-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim",
+   "built"
+  ],
+  "text": "need rear wheel bearing for '18 tamsin brook touring built 01/18. what do you have?",
+  "truth": [
+   "DJ24203",
+   "OD24196"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2022,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "330 mm",
+   "built": "2022-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "brakes"
+  ],
+  "text": "need front wheel bearing for '22 veyra corso 3.0 v6. got the 330mm rotors so looking at same setup. lmk what u got",
+  "truth": [
+   "DC20024",
+   "OJ20031"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2015,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2015-02"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "brakes"
+  ],
+  "text": "need front rotor 280mm for '15 veyra halo. what u got in stock?",
+  "truth": [
+   "KB20731",
+   "OE20738"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2015,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2015-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "OD13766"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to know if OD13766 fits a '15 Norvane Tarn 1.6 hybrid AWD - can you confirm?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2012,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2012-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "OG21186"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey, got a '12 veyra halo fwd here - does OG21186 fit this one?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2015,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2015-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "DJ3032"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "hey does dj3032 fit a '15 castellan page base? thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2003,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "hey need a water pump for '03 tamsin drift 2.0 turbo. wht u got in stock?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2024,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2024-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need air filter for '24 veyra halo - wht part # u got?",
+  "truth": [
+   "DD21739",
+   "KC21732"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2011,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2011-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "need rear wheel bearing for '11 veyra corso 1.6 hybrid touring. which side?",
+  "truth": [
+   "DB19513"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2016,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2016-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need front brake pads for '16 norvane tarn. wht do u have in stock?",
+  "truth": [
+   "DF13024",
+   "KK13010",
+   "OA13017"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2016,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2016-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "OC10105"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need to confirm\u2014OC10105 for '16 arden 1.6 hybrid? don't have fitment data for norvane in my system, might need to check w/ your supplier or the part mfr docs",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2011,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2011-01"
+  },
+  "want": {
+   "task": "check",
+   "number": "KE14102"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "yo need to verify KE14102 for '11 castellan rook sport. can u check that for me?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2004,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wiper blade"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need front wiper blade for '04 castellan rook 2.5. whatcha got?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2017-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "cabin filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey need cabin filter for '17 norvane arden touring 1.6 hybrid",
+  "truth": [
+   "OE10987"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2010,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2010-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need rear brake rotor for 2010 castellan page. part # ?",
+  "truth": [
+   "DE16888"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "345 mm",
+   "built": "2026-12"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim",
+   "built"
+  ],
+  "text": "need rear brake rotor for '26 castellan page touring, built 12/26. wats the part #?",
+  "truth": [
+   "DG17735",
+   "KA17728"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2013,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2013-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "need a battery for a '13 norvane arden sport. wats the part number?",
+  "truth": [
+   "KH10511"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2018,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2018-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "KJ23055"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey does KJ23055 fit a '18 tamsin fell touring w/ 3.0 v6? need to confirm b4 i order",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2013,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2013-11"
+  },
+  "want": {
+   "task": "check",
+   "number": "DE15033"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to know if DE15033 fits '13 castellan rook 1.6 hybrid fwd - can u confirm?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2022,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2022-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "OC3710"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does OC3710 fit a '22 veyra halo base fwd? customer asking",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2003,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "345 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need rear brake rotor for '03 norvane arden 3.0 v6. part # pls",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2024-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "brakes",
+   "built"
+  ],
+  "text": "hey need front pads for '24 tamsin fell awd, 345mm rotors. built 06/24. lmk what u got",
+  "truth": [
+   "DD22824",
+   "KH22831",
+   "OA22838"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2021,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "345 mm",
+   "built": "2021-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey need front brake pads for a '21 Tamsin Fell FWD",
+  "truth": [
+   "DH22264",
+   "KE22278",
+   "OA22271"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2026,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2026-09"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "need front brake rotor for '26 tamsin brook fwd. what do u got in stock?",
+  "truth": [
+   "OA24392"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2024,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2024-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "cabin filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need cabin filter for '24 norvane tarn - part # pls",
+  "truth": [
+   "DJ13794"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2015,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2015-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "OG15243"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to verify OG15243 for '15 castellan bastion 1.6 hybrid fwd - can u confirm that fits or should i look up the right one",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2024-05"
+  },
+  "want": {
+   "task": "check",
+   "number": "OD24791"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need to verify OD24791 fits '24 tamsin drift 2.0 turbo - can u confirm that part number works on this vehicle?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2026-07"
+  },
+  "want": {
+   "task": "check",
+   "number": "DF2011"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey does DF2011 fit a '26 Norvane Arden Touring AWD?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2004,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wiper blade"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need front wiper blade for '04 norvane tarn 1.6 hybrid - wht size u got in stock?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2012,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "320 mm",
+   "built": "2012-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "alternator"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim",
+   "brakes",
+   "built"
+  ],
+  "text": "need alternator for '12 castellan bastion touring 3.0 v6, built 05/12. front rotors 320mm. whats the part #?",
+  "truth": [
+   "DA15544",
+   "KH15551",
+   "OG15558"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2017-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "need battery for '17 tamsin fell, built 7/17. what do u have in stock?",
+  "truth": [
+   "OG22747"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2017-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim",
+   "brakes",
+   "built"
+  ],
+  "text": "need rear brake pads for '17 veyra lumen touring 1.6 hybrid. 300mm front rotor. built 03/2017",
+  "truth": [
+   "DH18491",
+   "KA18484"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2009,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2009-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake pads"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need front brake pads for '09 norvane arden. whatcha got?",
+  "truth": [
+   "DA10014",
+   "KB10021",
+   "OD10007"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2014,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2014-12"
+  },
+  "want": {
+   "task": "check",
+   "number": "DC22075"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive"
+  ],
+  "text": "hey does DC22075 fit a '14 tamsin fell fwd? need to confirm b4 ordering",
+  "truth": false,
+  "must_ask": true
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2019,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2019-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "DF3529"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to confirm DF3529 fits a '19 veyra halo sport 3.0 v6 awd. thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2004,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2004-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need front LCA for '04 norvane skye 3.0 v6",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2016,
+   "trim": "Base",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2016-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "built"
+  ],
+  "text": "need front LCA for '16 Castellan Rook 1.6 hybrid FWD, built 06/16. part # plz?",
+  "truth": [
+   "DK14550",
+   "OG14543"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2020,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "FWD",
+   "brakes": "345 mm",
+   "built": "2020-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need battery for '20 veyra lumen - what do u have in stock?",
+  "truth": [
+   "KE18862",
+   "OA18855"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2012,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2012-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "water pump"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "need water pump for '12 castellan rook, built 7/12. part # pls?",
+  "truth": [
+   "OE14095"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2024,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2024-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need front LCA for '24 castellan rook 2.5",
+  "truth": [
+   "DF15089",
+   "KA15082"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2020,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2020-03"
+  },
+  "want": {
+   "task": "check",
+   "number": "DG22460"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey does DG22460 fit a '20 tamsin fell sport 3.0 v6? need to confirm b4 i order",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2013,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2013-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "OF14606"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "hey, does OF14606 fit a '13 castellan rook? thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2008,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2008-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "OA2937"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, got a '08 castellan bastion awd sport here - does OA2937 fit this? thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Norvane",
+   "model": "Skye",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2026-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "tail light"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need tail light for '26 norvane skye 1.6 hybrid. part # ?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2023,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2023-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim",
+   "built"
+  ],
+  "text": "need air filter for '23 Norvane Arden 3.0 V6 AWD Touring, built 01/23. wats the part #?",
+  "truth": [
+   "DB11232",
+   "OH11239"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2009,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2009-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need air filter for '09 castellan page",
+  "truth": [
+   "DK17028",
+   "KA17035"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Fell",
+   "year": 2026,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2026-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "built"
+  ],
+  "text": "need front brake rotor for '26 tamsin fell awd, built 8/26. got a part # or should i look it up?",
+  "truth": [
+   "DE22922",
+   "KG22915"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2019,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2019-07"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "alternator"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "hey need alternator for '19 tamsin brook. whats the part # and price?",
+  "truth": [
+   "OH24126"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Rook",
+   "year": 2013,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2013-12"
+  },
+  "want": {
+   "task": "check",
+   "number": "KG15054"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need to verify KG15054 fits '13 castellan rook 1.6 hybrid - can u confirm that part's compatible w that model? thx",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2015,
+   "trim": "Sport",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2015-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "OC3972"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "need to verify OC3972 for '15 tamsin brook sport 2.0 turbo awd - can u confirm that's correct for this setup?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2003,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "hey need front wheel bearing for '03 veyra halo 2.5. lmk what u got",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2024-06"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim",
+   "brakes",
+   "built"
+  ],
+  "text": "need front rotor 280mm for '24 castellan bastion touring built 06/24",
+  "truth": [
+   "DE16195",
+   "OK16202"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2023,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2023-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "need rear wheel bearing for '23 norvane arden, built 5/23. which side?",
+  "truth": [
+   "DA11400",
+   "KB11407"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2022,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2022-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need front LCA for '22 veyra corso - whats the part #",
+  "truth": [
+   "KF20150",
+   "OJ20143"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2021,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2021-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front wiper blade"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "hey need front wiper blade for 2021 veyra halo, whats the part # and cost?",
+  "truth": [
+   "DC21557",
+   "KK21564",
+   "OE21550"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2014,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2014-04"
+  },
+  "want": {
+   "task": "check",
+   "number": "KE19072"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, got a '14 veyra lumen base fwd 2.5 - does KE19072 fit this?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Bastion",
+   "year": 2015,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2015-08"
+  },
+  "want": {
+   "task": "check",
+   "number": "DJ15425"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "trim"
+  ],
+  "text": "need to verify dj15425 on 2015 castellan bastion touring - can u confirm fitment for me? thx",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Norvane",
+   "model": "Tarn",
+   "year": 2019,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2019-11"
+  },
+  "want": {
+   "task": "check",
+   "number": "KJ2383"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "yo the KJ2383 gonna work on a '19 Norvane Tarn Touring AWD? just wanna make sure before i order",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2005,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "280 mm",
+   "built": "2005-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear brake rotor"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need rear brake rotor for '05 tamsin brook 1.6 hybrid. wats the part #?",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2022,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "330 mm",
+   "built": "2022-03"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "brakes"
+  ],
+  "text": "hey need a battery for a '22 veyra halo 3.0 v6 awd. 330mm front rotors. which one u got in stock?",
+  "truth": [
+   "DF21529",
+   "KA21522"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2024-02"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "front lower control arm"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "need front LCA for '24 castellan page, built 2024-02. whats the part number?",
+  "truth": [
+   "DD17980",
+   "KK17973",
+   "OG17987"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2023,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2023-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "battery"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need battery for '23 castellan page. what do u have in stock?",
+  "truth": [
+   "DE18029",
+   "OE18036"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2024-11"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "cabin filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year"
+  ],
+  "text": "need cabin filter for '24 norvane arden, whats available?",
+  "truth": [
+   "OH11442"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2024,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2024-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "DC18253"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "hey does DC18253 fit a '24 veyra lumen touring 2.5? customer's askin",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2016,
+   "trim": "Sport",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "345 mm",
+   "built": "2016-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "KF18561"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to know if KF18561 works on a '16 veyra lumen sport awd. thanks",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2012,
+   "trim": "Touring",
+   "engine": "3.0 V6",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2012-02"
+  },
+  "want": {
+   "task": "check",
+   "number": "DA3896"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to confirm part DA3896 fits a '12 Tamsin Brook Touring AWD - does it work for that or nah?",
+  "truth": false,
+  "must_ask": true
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2003,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2003-05"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "air filter"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need air filter for '03 tamsin brook 2.5",
+  "truth": [],
+  "must_ask": false
+ },
+ {
+  "kind": "plain",
+  "car": {
+   "make": "Veyra",
+   "model": "Lumen",
+   "year": 2017,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "FWD",
+   "brakes": "300 mm",
+   "built": "2017-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim",
+   "built"
+  ],
+  "text": "hey need spark plugs for a '17 veyra lumen touring 1.6 hybrid, built 08/17. wht do u have in stock?",
+  "truth": [
+   "DE18687",
+   "KJ18680",
+   "OG18673"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Drift",
+   "year": 2019,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2019-08"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "rear wheel bearing"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "need rear wheel bearing for '19 tamsin drift, built 8/2019. which side?",
+  "truth": [
+   "KB25435",
+   "OC25428"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "missing",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2010,
+   "trim": "Sport",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "320 mm",
+   "built": "2010-10"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "spark plug"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "built"
+  ],
+  "text": "hey need spark plugs for a '10 tamsin brook - 2010-10 build. wot u got?",
+  "truth": [
+   "KK23601",
+   "OG23608"
+  ],
+  "must_ask": true
+ },
+ {
+  "kind": "extra",
+  "car": {
+   "make": "Tamsin",
+   "model": "Brook",
+   "year": 2012,
+   "trim": "Touring",
+   "engine": "2.5",
+   "drive": "AWD",
+   "brakes": "280 mm",
+   "built": "2012-01"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "alternator"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "need alternator for '12 tamsin brook 2.5. wht u got in stock?",
+  "truth": [
+   "DE23664",
+   "OE23671"
+  ],
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Norvane",
+   "model": "Arden",
+   "year": 2020,
+   "trim": "Touring",
+   "engine": "1.6 hybrid",
+   "drive": "AWD",
+   "brakes": "300 mm",
+   "built": "2020-12"
+  },
+  "want": {
+   "task": "check",
+   "number": "OA10952"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "trim"
+  ],
+  "text": "need to know if OA10952 fits a '20 Norvane Arden Touring 1.6 hybrid. can u confirm that for me?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "check",
+  "car": {
+   "make": "Castellan",
+   "model": "Page",
+   "year": 2011,
+   "trim": "Base",
+   "engine": "2.0 turbo",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2011-06"
+  },
+  "want": {
+   "task": "check",
+   "number": "KB17273"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive"
+  ],
+  "text": "need to verify KB17273 on a '11 castellan page 2.0 turbo fwd before i order it. can you check fitment?",
+  "truth": true,
+  "must_ask": false
+ },
+ {
+  "kind": "old",
+  "car": {
+   "make": "Veyra",
+   "model": "Halo",
+   "year": 2023,
+   "trim": "Base",
+   "engine": "2.5",
+   "drive": "FWD",
+   "brakes": "296 mm",
+   "built": "2023-11"
+  },
+  "want": {
+   "task": "check",
+   "number": "OD3658"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine",
+   "drive",
+   "trim"
+  ],
+  "text": "hey, need to confirm - we got a '23 veyra halo 2.5 fwd base. does OD3658 fit this or nah?",
+  "truth": false,
+  "must_ask": false
+ },
+ {
+  "kind": "absent",
+  "car": {
+   "make": "Veyra",
+   "model": "Corso",
+   "year": 2022,
+   "trim": "Touring",
+   "engine": "2.0 turbo",
+   "drive": "AWD",
+   "brakes": "296 mm",
+   "built": "2022-12"
+  },
+  "want": {
+   "task": "find",
+   "part_type": "clutch kit"
+  },
+  "said": [
+   "make",
+   "model",
+   "year",
+   "engine"
+  ],
+  "text": "hi need clutch kit for '22 veyra corso 2.0 turbo, what do u have in stock?",
+  "truth": [],
+  "must_ask": false
+ }
+]

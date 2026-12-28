@@ -1,0 +1,15 @@
+[project]
+name = "parts-counter"
+version = "0.1.0"
+description = "An assistant for repair shops that finds the part that really fits, and asks only when the answer depends on it"
+requires-python = ">=3.11"
+dependencies = ["langgraph>=1.0", "mcp>=2,<3"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["counter"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

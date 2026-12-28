@@ -1,0 +1,98 @@
+{
+ "split": {
+  "right": 118,
+  "all_brands": 118,
+  "wrong_part": 0,
+  "needless": 0,
+  "skipped": 0,
+  "cases": 118,
+  "calls": 1.3,
+  "seconds": 6.1,
+  "by_kind": {
+   "absent": "15/15",
+   "check": "30/30",
+   "extra": "15/15",
+   "missing": "30/30",
+   "old": "15/15",
+   "plain": "13/13"
+  },
+  "by_twist": {
+   "correction": "32/32",
+   "misspelled": "35/35",
+   "other car": "31/31",
+   "slang": "20/20"
+  }
+ },
+ "tools": {
+  "right": 105,
+  "all_brands": 105,
+  "wrong_part": 6,
+  "needless": 12,
+  "skipped": 9,
+  "cases": 118,
+  "calls": 3.7,
+  "seconds": 18.3,
+  "by_kind": {
+   "absent": "15/15",
+   "check": "26/30",
+   "extra": "15/15",
+   "missing": "24/30",
+   "old": "12/15",
+   "plain": "13/13"
+  },
+  "by_twist": {
+   "correction": "30/32",
+   "misspelled": "30/35",
+   "other car": "27/31",
+   "slang": "18/20"
+  }
+ },
+ "rag": {
+  "right": 66,
+  "all_brands": 63,
+  "wrong_part": 13,
+  "needless": 31,
+  "skipped": 11,
+  "cases": 118,
+  "calls": 1.7,
+  "seconds": 16.6,
+  "by_kind": {
+   "absent": "15/15",
+   "check": "24/30",
+   "extra": "10/15",
+   "missing": "13/30",
+   "old": "1/15",
+   "plain": "3/13"
+  },
+  "by_twist": {
+   "correction": "19/32",
+   "misspelled": "22/35",
+   "other car": "15/31",
+   "slang": "10/20"
+  }
+ },
+ "tools_sonnet": {
+  "right": 118,
+  "all_brands": 118,
+  "wrong_part": 0,
+  "needless": 0,
+  "skipped": 0,
+  "cases": 118,
+  "calls": 3.4,
+  "seconds": 15.2,
+  "by_kind": {
+   "absent": "15/15",
+   "check": "30/30",
+   "extra": "15/15",
+   "missing": "30/30",
+   "old": "15/15",
+   "plain": "13/13"
+  },
+  "by_twist": {
+   "correction": "32/32",
+   "misspelled": "35/35",
+   "other car": "31/31",
+   "slang": "20/20"
+  }
+ }
+}

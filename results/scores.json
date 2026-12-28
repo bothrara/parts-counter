@@ -1,0 +1,56 @@
+{
+ "split": {
+  "right": 151,
+  "all_brands": 151,
+  "wrong_part": 0,
+  "needless": 0,
+  "skipped": 0,
+  "cases": 151,
+  "calls": 1.3,
+  "seconds": 6.4,
+  "by_kind": {
+   "absent": "20/20",
+   "check": "36/36",
+   "extra": "19/19",
+   "missing": "40/40",
+   "old": "19/19",
+   "plain": "17/17"
+  }
+ },
+ "tools": {
+  "right": 133,
+  "all_brands": 130,
+  "wrong_part": 10,
+  "needless": 17,
+  "skipped": 8,
+  "cases": 151,
+  "calls": 3.7,
+  "seconds": 17.5,
+  "by_kind": {
+   "absent": "20/20",
+   "check": "33/36",
+   "extra": "19/19",
+   "missing": "33/40",
+   "old": "13/19",
+   "plain": "15/17"
+  }
+ },
+ "rag": {
+  "right": 101,
+  "all_brands": 97,
+  "wrong_part": 21,
+  "needless": 41,
+  "skipped": 5,
+  "cases": 151,
+  "calls": 1.7,
+  "seconds": 16.1,
+  "by_kind": {
+   "absent": "19/20",
+   "check": "29/36",
+   "extra": "13/19",
+   "missing": "26/40",
+   "old": "4/19",
+   "plain": "10/17"
+  }
+ }
+}
